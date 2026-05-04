@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Todo App",
+  title: "Joe's Cool Tasks",
   description: "A simple todo list app built with Next.js",
 };
 
